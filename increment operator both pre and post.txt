@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main() {
+    int a;
+    scanf("%d",&a);
+    if (++a) {
+        printf("pre increment:%d",a);
+    }
+    if (a*=1) {
+        printf("post increment:%d",a);
+    }
+    return 0;
+}
